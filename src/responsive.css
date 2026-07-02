@@ -1,0 +1,101 @@
+/* ===========================
+   Tablet
+=========================== */
+@media (max-width: 992px) {
+
+  .hero-btns{
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .grid-4{
+    grid-template-columns: repeat(2,1fr) !important;
+  }
+
+  .nav-links{
+    gap:16px !important;
+  }
+}
+
+
+/* ===========================
+   Mobile
+=========================== */
+@media (max-width:768px){
+
+  section{
+    padding:70px 18px !important;
+  }
+
+  h1{
+    font-size:42px !important;
+    line-height:1.2;
+  }
+
+  h2{
+    font-size:30px !important;
+  }
+
+  h3{
+    font-size:22px !important;
+  }
+
+  p{
+    font-size:15px !important;
+    line-height:1.7 !important;
+  }
+
+  .hero-btns{
+    flex-direction:column;
+    width:100%;
+    gap:15px;
+  }
+
+  .hero-btns button{
+    width:100%;
+    max-width:320px;
+  }
+
+  .grid-4{
+    grid-template-columns:1fr !important;
+  }
+
+  .nav-links{
+    display:none;
+  }
+
+  img{
+    max-width:100%;
+    height:auto;
+  }
+
+  button{
+    width:100%;
+  }
+
+}
+
+
+/* ===========================
+   Small Phones
+=========================== */
+
+@media (max-width:480px){
+
+  section{
+    padding:60px 15px !important;
+  }
+
+  h1{
+    font-size:34px !important;
+  }
+
+  h2{
+    font-size:26px !important;
+  }
+
+  p{
+    font-size:14px !important;
+  }
+
+}
