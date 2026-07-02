@@ -1,8 +1,11 @@
 import { useState } from "react";
 import { colors } from "./components/colors";
 import "./mobile.css"
+interface ReservationProps {
+  onReserve: (reservation: any) => void;
+}
 
-export default function Reservation() {
+export default function Reservation({ onReserve }: ReservationProps) {
   const [reservationForm, setReservationForm] = useState({
     name: "",
     email: "",
@@ -13,10 +16,15 @@ export default function Reservation() {
     occasion: "",
   });
 
+  
+
   const [reservationDone, setReservationDone] = useState(false);
+  
+  
 
   const handleReservation = (e: React.FormEvent) => {
     e.preventDefault();
+    onReserve(reservationForm);
     setReservationDone(true);
     setTimeout(() => setReservationDone(false), 4000);
 

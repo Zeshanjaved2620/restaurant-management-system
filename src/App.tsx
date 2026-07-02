@@ -14,7 +14,7 @@ import Testimonials from "./Testimonial";
 import AboutUs from "./About";
 import Special from "./special";
 import MobileNavbar from "./MobileNavbar";
-import Signin from "./signin";
+import Signin from "./Signin";
 import Signup from "./Signup";
 import UserProfile from "./Profile";
 import OrderCart from "./OrderCart";
@@ -29,10 +29,10 @@ export default function App() {
 
   const [orders, setOrders] = useState<any[]>([]);
   const [reservations, setReservations] = useState<any[]>([]);
-  const [reviews, setReviews] = useState<any[]>([]);
-  const [favourites, setFavourites] = useState<any[]>([]);
-  const [messages, setMessages] = useState<any[]>([]);
-  const [newsletter, setNewsletter] = useState(false);
+  const [reviews] = useState<any[]>([]);
+const [favourites] = useState<any[]>([]);
+const [messages] = useState<any[]>([]);
+const [newsletter] = useState(false);
   const [activeMenuCat, setActiveMenuCat] = useState(0);
   const [showCart, setShowCart] = useState(false);
 const [addedItems, setAddedItems] = useState<Record<string, boolean>>({});
@@ -179,7 +179,9 @@ const placeOrder = () => {
     })
   }
 />
-      <Gallery />
+      <Gallery
+  onVideoOpen={() => alert("Video Coming Soon!")}
+/>
       <NewsletterLoyalty />
 
       <Reservation onReserve={addReservation} />

@@ -13,8 +13,6 @@ interface HeroProps {
 
 export default function Hero({
   heroLoaded,
-  scrollTo,
-  onVideoOpen,
 }: HeroProps) {
   return (
 

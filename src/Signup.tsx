@@ -5,9 +5,13 @@ import { signupUser } from "./api/authApi";
 
 interface SignUpProps {
   onClose: () => void;
+  onSignin: () => void;
 }
 
-export default function Signup({ onClose }: SignUpProps) {
+export default function Signup({
+  onClose,
+  onSignin,
+}: SignUpProps) {
   const [form, setForm] = useState({
     name: "",
     phone: "",
@@ -41,7 +45,9 @@ export default function Signup({ onClose }: SignUpProps) {
         confirmPassword: "",
       });
 
+      
       onClose();
+        onSignin();
     } catch (error: any) {
       alert(
         error.response?.data?.message || "Signup Failed"
